@@ -13,6 +13,8 @@ It also starts on other **Galaxy S** models, **realme**, **OnePlus** and other A
 
 **[Download ZIP](../../archive/refs/heads/main.zip)** · **[Română](README.ro.md)** · **[Instructions for AI agents](AGENTS.md)**
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/johhhnnysins)
+
 ## What has been tested
 
 | Phone | Status |
