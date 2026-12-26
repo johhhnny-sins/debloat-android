@@ -2,7 +2,7 @@
 
 ![Debloat Android: aplicațiile inutile și reclamele oprite, apelurile, mesajele și banca pornite](images/banner.png)
 
-**[English](README.md)**
+[English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
 Oprește aplicațiile inutile, reclamele și o parte din telemetrie. **Nu șterge nimic** și nu cere root. Tot ce schimbă scriptul se poate anula.
 
@@ -13,7 +13,7 @@ Oprește aplicațiile inutile, reclamele și o parte din telemetrie. **Nu șterg
 
 **[Descarcă pachetul (ZIP)](../../archive/refs/heads/main.zip)**
 
-[![Fă-mi cinste cu o cafea pe Ko-fi](https://img.shields.io/badge/Ko--fi-F%C4%83--mi_cinste_cu_o_cafea-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/johhhnnysins)
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/F%C4%83--mi_cinste_cu_o_cafea-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Fă-mi cinste cu o cafea pe Ko-fi" width="420"></a>
 
 **Cât e testat:** aceleași comenzi au fost aplicate pe un OPPO Reno 13 (Android 16, ColorOS 16). Scriptul a fost rulat cap-coadă, cu anulare, pe un telefon simulat. Pe un Samsung Galaxy S22 Ultra (Android 16), scriptul a oprit 18 aplicații și telefonul n-a refuzat niciuna; acolo nu au fost rulate setările și anularea. Pornește și pe alte modele Galaxy S, OPPO, realme și OnePlus, dar acolo nu a fost testat. Pe alte telefoane Android îți dă un avertisment și propune doar aplicațiile pe care le găsește. Întrebările scriptului sunt în engleză; răspunzi cu `y` sau `d` (da) și `n` (nu).
 

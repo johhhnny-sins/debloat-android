@@ -1,0 +1,107 @@
+# Debloat Android: ADB로 불필요한 기본 앱 끄기, 루팅 불필요, 되돌리기 가능
+
+![Debloat Android](images/banner.png)
+
+[English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Română](README.ro.md)
+
+Windows PC에서 Android 휴대전화의 기본 설치 앱, 잠금 화면 광고, 추적기, 일부 원격 측정을 끕니다. ADB를 사용하며 **루팅이 필요 없고**, **아무것도 삭제하지 않으며**, 클릭 한 번으로 되돌릴 수 있습니다.
+
+**사용한 휴대전화:**
+
+- **OPPO Reno 13** (Android 16, ColorOS 16)
+- **Samsung Galaxy S22 Ultra** (Android 16, One UI)
+
+**[ZIP 다운로드](../../archive/refs/heads/main.zip)**
+
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+
+## 테스트 현황
+
+| 휴대전화 | 상태 |
+|---|---|
+| OPPO Reno 13 | 같은 변경을 ADB로 직접 적용했습니다. 스크립트 자체는 시뮬레이션 모드로만 실행했습니다. |
+| Samsung Galaxy S22 Ultra (SM-S908B) | 스크립트가 앱 18개를 껐고 휴대전화가 거부한 앱은 없었습니다. 설정 변경과 되돌리기는 이 기기에서 테스트하지 않았습니다. |
+| 가상 휴대전화(시뮬레이션) | 전체 실행 및 전체 되돌리기 |
+| 기타 Samsung Galaxy S, OPPO, realme, OnePlus, Xiaomi, Pixel 등 | 테스트하지 않았습니다. 스크립트는 휴대전화에서 찾은 앱만 보여 줍니다. |
+
+스크립트의 질문은 영어로 나옵니다. `y`(예) 또는 `n`(아니요)으로 답하세요.
+
+## 준비물
+
+- 인터넷에 연결된 Windows 10 또는 11 PC
+- 데이터 전송용 USB 케이블(충전 전용은 안 됨)
+- 중요한 사진 백업
+
+처음 실행할 때 `adb`가 Google에서 자동으로 다운로드됩니다.
+
+## 1. 휴대전화 준비
+
+1. 설정 → 기기 정보 → 버전 → **빌드 번호**를 7번 누릅니다. Samsung: 설정 → 휴대전화 정보 → 소프트웨어 정보.
+2. 설정 → 시스템 및 업데이트 → **개발자 옵션** → **USB 디버깅**을 켭니다. Samsung은 설정 맨 아래에 있습니다. USB 디버깅이 회색이면 보안 및 개인정보 보호에서 Auto Blocker를 끄고, 작업이 끝나면 다시 켜세요.
+3. 휴대전화를 연결하고 잠금을 해제한 뒤 **허용**을 누릅니다.
+
+메뉴 이름은 모델마다 다를 수 있습니다.
+
+## 2. 스크립트 실행
+
+1. ZIP 전체의 압축을 풉니다. 압축 파일 안에서 바로 실행하지 마세요.
+2. **Simulate.bat**을 열어 끌 수 있는 앱을 확인합니다. 아무것도 바뀌지 않습니다.
+3. **Start.bat**을 열고 `y` 또는 `n`으로 답합니다. 사용하는 앱에는 `n`으로 답하세요.
+4. 휴대전화를 다시 시작하고 통화, 인터넷, 은행 앱을 확인합니다.
+5. **USB 디버깅**을 끕니다.
+
+Windows 경고가 나타나면 먼저 메모장으로 `debloat.ps1`을 읽어 볼 수 있습니다. 그런 다음 추가 정보 → 실행을 선택하세요.
+
+![Simulate.bat](images/simulation.png)
+
+## 변경 내용
+
+| 단계 | 변경 |
+|---|---|
+| 권장 앱, 질문 한 번 | 잠금 화면 매거진, OPPO 및 Samsung 통계와 진단, 숨겨진 Facebook 및 Amazon 서비스, OPPO Store, 노래방 |
+| 선택 앱, 앱마다 질문 | OPPO: 브라우저, 검색, 음악, 어린이 공간. Samsung: Bixby, AR Emoji, Samsung Free, Gaming Hub, Customization Service. 그 밖에 Link to Windows, OneDrive, Google Meet, Files by Google, CapCut 등 |
+| AdGuard 프라이빗 DNS | 많은 광고와 추적기를 차단하지만 YouTube나 Facebook 광고는 차단하지 않습니다 |
+| 애니메이션 | 두 배 빠르게 |
+| 잠금 화면 | 잠금을 해제할 때까지 알림 내용을 숨깁니다 |
+| 왼쪽 페이지(OPPO, realme, OnePlus) | 홈 화면 왼쪽 페이지를 제거합니다 |
+
+전체 목록은 [`apps.txt`](apps.txt)에 있습니다. 줄을 지우면 해당 앱을 건너뜁니다.
+
+## 되돌리기
+
+휴대전화를 연결하고 **Undo.bat**을 엽니다. 스크립트가 끈 앱이 다시 켜지고 설정은 이전 값으로 돌아갑니다.
+
+`saved-….json` 파일을 보관하세요. 휴대전화에서 변경한 내용이 저장되어 있습니다.
+
+## 문제 해결
+
+- **"found: 0"이 나올 때:** 다른 케이블이나 USB 포트를 써 보고, 잠금을 해제하고, USB 모드를 파일 전송으로 바꾼 뒤 USB 디버깅을 확인하세요.
+- **호텔이나 회사 Wi-Fi가 안 될 때:** 연결 설정에서 프라이빗 DNS를 자동으로 바꾸세요.
+- **"refused by the phone"이 나올 때:** 시스템이 그 앱을 보호합니다. 스크립트는 나머지를 계속 진행합니다.
+- **시스템 업데이트 후 앱이 다시 나타날 때:** `Start.bat`을 다시 실행하세요.
+
+## 수동 ADB 명령
+
+`adb`가 설치된 Windows, macOS, Linux에서 사용할 수 있습니다:
+
+```
+adb devices
+adb shell pm list packages
+adb shell pm disable-user --user 0 com.heytap.pictorial
+adb shell pm enable --user 0 com.heytap.pictorial
+
+adb shell settings get global private_dns_mode
+adb shell settings put global private_dns_specifier dns.adguard-dns.com
+adb shell settings put global private_dns_mode hostname
+adb shell settings put global window_animation_scale 0.5
+```
+
+`disable-user`는 앱을 끄고 `enable`은 다시 켭니다. 설정을 바꾸기 전에 이전 값(`settings get`)을 적어 두세요.
+
+## 기여하기
+
+휴대전화 모델, Android 및 ColorOS 또는 One UI 버전, 잘된 점과 안 된 점을 [issue](../../issues)로 남겨 주세요. `saved-….json` 파일은 공개하지 마세요. 파일 이름에 휴대전화 일련번호가 들어 있습니다.
+
+## 라이선스
+
+[MIT](LICENSE). OPPO, Samsung, Google, AdGuard와 관련 없는 독립 프로젝트입니다. ADB는 포함되어 있지 않으며 Google에서 자체 라이선스에 따라 다운로드됩니다. 사용에 따른 책임은 사용자에게 있습니다.

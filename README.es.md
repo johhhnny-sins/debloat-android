@@ -1,0 +1,107 @@
+# Debloat Android: elimina el bloatware con ADB, sin root y reversible
+
+![Debloat Android](images/banner.png)
+
+[English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
+Desactiva desde un PC con Windows las aplicaciones preinstaladas, los anuncios de la pantalla de bloqueo, los rastreadores y parte de la telemetría de tu teléfono Android. Usa ADB, **no necesita root**, **no borra nada** y se deshace con un clic.
+
+**Teléfonos usados:**
+
+- **OPPO Reno 13** (Android 16, ColorOS 16)
+- **Samsung Galaxy S22 Ultra** (Android 16, One UI)
+
+**[Descargar ZIP](../../archive/refs/heads/main.zip)**
+
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+
+## Qué se ha probado
+
+| Teléfono | Estado |
+|---|---|
+| OPPO Reno 13 | Los mismos cambios se aplicaron a mano por ADB. El script solo se ejecutó en modo simulación. |
+| Samsung Galaxy S22 Ultra (SM-S908B) | El script desactivó 18 aplicaciones y el teléfono no rechazó ninguna. No se probaron allí los ajustes ni la opción de deshacer. |
+| Teléfono simulado | Ejecución completa y restauración completa |
+| Otros Samsung Galaxy S, OPPO, realme, OnePlus, Xiaomi, Pixel, etc. | Sin probar. El script solo ofrece las aplicaciones que encuentra en el teléfono. |
+
+Las preguntas del script están en inglés: responde `y` (sí) o `n` (no).
+
+## Qué necesitas
+
+- Un PC con Windows 10 u 11 e internet
+- Un cable USB de datos, no uno solo de carga
+- Una copia de seguridad de tus fotos importantes
+
+La primera vez, `adb` se descarga automáticamente desde Google.
+
+## 1. Prepara el teléfono
+
+1. Ajustes → Acerca del dispositivo → Versión → pulsa 7 veces **Número de compilación**. En Samsung: Ajustes → Acerca del teléfono → Información de software.
+2. Ajustes → Sistema y actualizaciones → **Opciones de desarrollador** → activa **Depuración USB**. En Samsung, están al final de Ajustes. Si la opción aparece en gris, desactiva Auto Blocker en Seguridad y privacidad y vuelve a activarlo al terminar.
+3. Conecta el teléfono, desbloquéalo y pulsa **Permitir**.
+
+Los nombres de los menús pueden variar según el modelo.
+
+## 2. Ejecuta el script
+
+1. Extrae todo el ZIP. No lo ejecutes desde dentro del archivo.
+2. Abre **Simulate.bat** para ver qué se podría desactivar. No cambia nada.
+3. Abre **Start.bat** y responde `y` o `n`. Responde `n` para las aplicaciones que uses.
+4. Reinicia el teléfono. Comprueba las llamadas, internet y la aplicación del banco.
+5. Desactiva la **Depuración USB**.
+
+Si Windows muestra un aviso, puedes leer antes `debloat.ps1` en el Bloc de notas. Después: Más información → Ejecutar de todas formas.
+
+![Simulate.bat](images/simulation.png)
+
+## Qué hace
+
+| Paso | Cambio |
+|---|---|
+| Aplicaciones recomendadas, una sola pregunta | Revista de la pantalla de bloqueo, estadísticas y diagnóstico de OPPO y Samsung, servicios ocultos de Facebook y Amazon, OPPO Store, karaoke |
+| Aplicaciones opcionales, una pregunta por cada una | OPPO: navegador, búsqueda, música, espacio infantil. Samsung: Bixby, AR Emoji, Samsung Free, Gaming Hub, Customization Service. También Link to Windows, OneDrive, Google Meet, Files by Google, CapCut y otras |
+| DNS privado de AdGuard | Bloquea muchos anuncios y rastreadores, pero no los anuncios de YouTube o Facebook |
+| Animaciones | El doble de rápidas |
+| Pantalla de bloqueo | Oculta el contenido de las notificaciones hasta que desbloqueas |
+| Página izquierda (OPPO, realme, OnePlus) | Quita la página a la izquierda de la pantalla de inicio |
+
+La lista completa está en [`apps.txt`](apps.txt). Borra una línea para omitir esa aplicación.
+
+## Deshacer
+
+Conecta el teléfono y abre **Undo.bat**. Las aplicaciones que desactivó el script se activan de nuevo y los ajustes vuelven a sus valores anteriores.
+
+Conserva el archivo `saved-….json`: guarda lo que se cambió en tu teléfono.
+
+## Problemas
+
+- **«found: 0»:** prueba otro cable o puerto USB, desbloquea el teléfono, elige el modo USB de transferencia de archivos y revisa la Depuración USB.
+- **No funciona una red Wi-Fi de hotel u oficina:** pon el DNS privado en Automático en los ajustes de conexión.
+- **«refused by the phone»:** el sistema protege esa aplicación. El script continúa con las demás.
+- **Las aplicaciones volvieron tras una actualización:** ejecuta `Start.bat` otra vez.
+
+## Comandos ADB manuales
+
+En Windows, macOS o Linux con `adb` instalado:
+
+```
+adb devices
+adb shell pm list packages
+adb shell pm disable-user --user 0 com.heytap.pictorial
+adb shell pm enable --user 0 com.heytap.pictorial
+
+adb shell settings get global private_dns_mode
+adb shell settings put global private_dns_specifier dns.adguard-dns.com
+adb shell settings put global private_dns_mode hostname
+adb shell settings put global window_animation_scale 0.5
+```
+
+`disable-user` desactiva una aplicación y `enable` la activa de nuevo. Anota el valor anterior de un ajuste (`settings get`) antes de cambiarlo.
+
+## Contribuir
+
+Abre un [issue](../../issues) con el modelo del teléfono, las versiones de Android y de ColorOS o One UI, qué funcionó y qué falló. No publiques tu archivo `saved-….json`: su nombre contiene el número de serie del teléfono.
+
+## Licencia
+
+[MIT](LICENSE). Proyecto independiente, sin relación con OPPO, Samsung, Google ni AdGuard. ADB no está incluido; se descarga de Google con su propia licencia. Úsalo bajo tu propia responsabilidad.

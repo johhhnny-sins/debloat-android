@@ -2,6 +2,8 @@
 
 ![Debloat Android: preinstalled apps, ads and trackers turned off, calls, messages and banking left on](images/banner.png)
 
+**English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
 Remove bloatware from your Android phone from a Windows PC: preinstalled apps, lock screen ads, trackers and part of the telemetry. It uses ADB, needs **no root**, **deletes nothing**, and has a one-click undo.
 
 **Phones used:**
@@ -11,9 +13,9 @@ Remove bloatware from your Android phone from a Windows PC: preinstalled apps, l
 
 It also starts on other **Galaxy S** models, **realme**, **OnePlus** and other Android phones. It only offers apps it finds on the phone.
 
-**[Download ZIP](../../archive/refs/heads/main.zip)** · **[Română](README.ro.md)** · **[Instructions for AI agents](AGENTS.md)**
+**[Download ZIP](../../archive/refs/heads/main.zip)** · **[Instructions for AI agents](AGENTS.md)**
 
-[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/johhhnnysins)
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
 
 ## What has been tested
 

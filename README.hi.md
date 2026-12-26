@@ -1,0 +1,107 @@
+# Debloat Android: ADB से फ़ालतू ऐप बंद करें, बिना रूट, वापस बदलने योग्य
+
+![Debloat Android](images/banner.png)
+
+[English](README.md) · [中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
+Windows PC से अपने Android फ़ोन के पहले से इंस्टॉल ऐप, लॉक स्क्रीन के विज्ञापन, ट्रैकर और कुछ टेलीमेट्री बंद करें। यह ADB का उपयोग करता है, **रूट की ज़रूरत नहीं**, **कुछ भी डिलीट नहीं करता** और एक क्लिक से सब वापस हो जाता है।
+
+**इस्तेमाल किए गए फ़ोन:**
+
+- **OPPO Reno 13** (Android 16, ColorOS 16)
+- **Samsung Galaxy S22 Ultra** (Android 16, One UI)
+
+**[ZIP डाउनलोड करें](../../archive/refs/heads/main.zip)**
+
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+
+## क्या जाँचा गया है
+
+| फ़ोन | स्थिति |
+|---|---|
+| OPPO Reno 13 | यही बदलाव ADB से हाथ से किए गए। स्क्रिप्ट इस पर केवल सिमुलेशन मोड में चलाई गई। |
+| Samsung Galaxy S22 Ultra (SM-S908B) | स्क्रिप्ट ने 18 ऐप बंद किए और फ़ोन ने किसी को मना नहीं किया। सेटिंग और वापसी (Undo) इस पर नहीं जाँची गईं। |
+| सिम्युलेटेड फ़ोन | पूरी प्रक्रिया और पूरी वापसी |
+| दूसरे Samsung Galaxy S, OPPO, realme, OnePlus, Xiaomi, Pixel आदि | जाँच नहीं हुई। स्क्रिप्ट केवल वही ऐप दिखाती है जो फ़ोन पर मिलते हैं। |
+
+स्क्रिप्ट के सवाल अंग्रेज़ी में हैं: `y` (हाँ) या `n` (नहीं) लिखें।
+
+## क्या चाहिए
+
+- Windows 10 या 11 वाला PC और इंटरनेट
+- डेटा वाली USB केबल, केवल चार्जिंग वाली नहीं
+- ज़रूरी फ़ोटो का बैकअप
+
+पहली बार चलाने पर `adb` अपने आप Google से डाउनलोड होता है।
+
+## 1. फ़ोन तैयार करें
+
+1. सेटिंग → डिवाइस के बारे में → वर्शन → **बिल्ड नंबर (Build number)** पर 7 बार टैप करें। Samsung: सेटिंग → फ़ोन के बारे में → सॉफ़्टवेयर जानकारी।
+2. सेटिंग → सिस्टम और अपडेट → **डेवलपर विकल्प (Developer options)** → **USB डीबगिंग (USB debugging)** चालू करें। Samsung में यह सेटिंग के सबसे नीचे है। अगर USB डीबगिंग धूसर दिखे, तो सुरक्षा और गोपनीयता में Auto Blocker बंद करें और काम के बाद फिर चालू करें।
+3. फ़ोन जोड़ें, अनलॉक करें और **अनुमति दें (Allow)** पर टैप करें।
+
+मेन्यू के नाम मॉडल के अनुसार अलग हो सकते हैं।
+
+## 2. स्क्रिप्ट चलाएँ
+
+1. पूरी ZIP निकालें (extract)। इसे आर्काइव के अंदर से न चलाएँ।
+2. **Simulate.bat** खोलें और देखें कि क्या बंद हो सकता है। इससे कुछ नहीं बदलता।
+3. **Start.bat** खोलें और `y` या `n` लिखें। जो ऐप आप इस्तेमाल करते हैं, उनके लिए `n` लिखें।
+4. फ़ोन रीस्टार्ट करें। कॉल, इंटरनेट और बैंक ऐप जाँचें।
+5. **USB डीबगिंग** बंद करें।
+
+अगर Windows चेतावनी दे, तो पहले `debloat.ps1` को Notepad में पढ़ सकते हैं। फिर More info → Run anyway चुनें।
+
+![Simulate.bat](images/simulation.png)
+
+## यह क्या करता है
+
+| चरण | बदलाव |
+|---|---|
+| सुझाए गए ऐप, एक ही सवाल | लॉक स्क्रीन मैगज़ीन, OPPO और Samsung के आँकड़े और डायग्नोस्टिक, Facebook और Amazon की छिपी सेवाएँ, OPPO Store, कराओके |
+| वैकल्पिक ऐप, हर एक के लिए सवाल | OPPO: ब्राउज़र, खोज, संगीत, किड्स स्पेस। Samsung: Bixby, AR Emoji, Samsung Free, Gaming Hub, Customization Service। साथ में Link to Windows, OneDrive, Google Meet, Files by Google, CapCut और अन्य |
+| AdGuard प्राइवेट DNS | कई विज्ञापन और ट्रैकर रोकता है, पर YouTube या Facebook के विज्ञापन नहीं |
+| ऐनिमेशन | दोगुने तेज़ |
+| लॉक स्क्रीन | अनलॉक करने तक नोटिफ़िकेशन की सामग्री छिपाता है |
+| बायाँ पेज (OPPO, realme, OnePlus) | होम स्क्रीन के बाईं ओर का पेज हटाता है |
+
+पूरी सूची [`apps.txt`](apps.txt) में है। किसी ऐप को छोड़ने के लिए उसकी लाइन हटा दें।
+
+## वापस बदलें
+
+फ़ोन जोड़ें और **Undo.bat** खोलें। स्क्रिप्ट से बंद हुए ऐप फिर चालू हो जाते हैं और सेटिंग पहले जैसी हो जाती हैं।
+
+`saved-….json` फ़ाइल संभालकर रखें: इसमें आपके फ़ोन पर हुए बदलाव दर्ज हैं।
+
+## समस्याएँ
+
+- **"found: 0":** दूसरी केबल या USB पोर्ट आज़माएँ, फ़ोन अनलॉक करें, USB मोड को फ़ाइल ट्रांसफ़र पर रखें और USB डीबगिंग जाँचें।
+- **होटल या ऑफ़िस का Wi-Fi नहीं चल रहा:** कनेक्शन सेटिंग में प्राइवेट DNS को ऑटोमैटिक करें।
+- **"refused by the phone":** सिस्टम उस ऐप की रक्षा करता है। स्क्रिप्ट बाकी ऐप के साथ आगे बढ़ती है।
+- **सिस्टम अपडेट के बाद ऐप लौट आए:** `Start.bat` फिर चलाएँ।
+
+## हाथ से ADB कमांड
+
+Windows, macOS और Linux पर, जहाँ `adb` इंस्टॉल हो:
+
+```
+adb devices
+adb shell pm list packages
+adb shell pm disable-user --user 0 com.heytap.pictorial
+adb shell pm enable --user 0 com.heytap.pictorial
+
+adb shell settings get global private_dns_mode
+adb shell settings put global private_dns_specifier dns.adguard-dns.com
+adb shell settings put global private_dns_mode hostname
+adb shell settings put global window_animation_scale 0.5
+```
+
+`disable-user` ऐप को बंद करता है और `enable` उसे फिर चालू करता है। सेटिंग बदलने से पहले उसका पुराना मान (`settings get`) लिख लें।
+
+## योगदान
+
+[issue](../../issues) खोलें और फ़ोन का मॉडल, Android और ColorOS या One UI का वर्शन, क्या चला और क्या नहीं चला, यह लिखें। अपनी `saved-….json` फ़ाइल सार्वजनिक न करें: उसके नाम में फ़ोन का सीरियल नंबर होता है।
+
+## लाइसेंस
+
+[MIT](LICENSE)। स्वतंत्र प्रोजेक्ट, OPPO, Samsung, Google या AdGuard से कोई संबंध नहीं। ADB शामिल नहीं है; यह Google से उसके अपने लाइसेंस के तहत डाउनलोड होता है। अपने जोखिम पर उपयोग करें।
