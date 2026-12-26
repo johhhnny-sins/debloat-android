@@ -1,0 +1,49 @@
+# mode|package|description      mode: recommended = one question for all, ask = asked one by one
+# Delete a line to skip that app. Packages missing from the phone are ignored.
+recommended|com.heytap.pictorial|Lock screen magazine
+recommended|com.heytap.mcs|OPPO/HeyTap push service
+recommended|com.oplus.statistics.rom|OPPO usage statistics
+recommended|com.oplus.logkit|Log collection
+recommended|com.oplus.onetrace|Diagnostic data collection
+recommended|com.debug.loggerui|Debug logger
+recommended|com.google.android.feedback|Google Feedback
+recommended|com.amazon.appmanager|Hidden Amazon installer
+recommended|com.facebook.appmanager|Hidden Facebook installer
+recommended|com.facebook.services|Hidden Facebook service
+recommended|com.facebook.system|Hidden Facebook service
+recommended|com.oplus.contentportal|Content recommendations
+recommended|com.oplus.member|OPPO membership
+recommended|com.oppo.store.saas|OPPO Store
+recommended|com.coloros.operationManual|Phone manual
+recommended|com.coloros.karaoke|Karaoke
+ask|com.heytap.browser|OPPO browser (only if you have Chrome or another browser)
+ask|com.oppo.quicksearchbox|OPPO search
+ask|com.heytap.music|OPPO music (only if you use another player)
+ask|com.coloros.childrenspace|Kids space
+ask|com.oplus.riderMode|Rider mode
+ask|com.oneplus.brickmode|Zen mode (phone break)
+ask|com.google.android.apps.tachyon|Google Meet (NOT if you make video calls with it)
+ask|com.google.android.apps.nbu.files|Files by Google (only if you have another file manager)
+ask|com.lemon.lvoverseas|CapCut (NOT if you use it)
+recommended|com.samsung.android.knox.analytics.uploader|Samsung Knox usage statistics
+recommended|com.sec.android.diagmonagent|Samsung diagnostic data collection
+recommended|com.samsung.android.app.omcagent|Samsung installer for suggested apps
+recommended|com.swiftkey.swiftkeyconfigurator|SwiftKey setup helper
+ask|com.samsung.android.rubin.app|Samsung Customization Service (profiling for ads and suggestions)
+ask|com.samsung.android.bixby.agent|Bixby (NOT if you use its voice commands)
+ask|com.samsung.android.bixby.wakeup|Bixby voice wake-up
+ask|com.samsung.android.aremoji|AR Emoji
+ask|com.samsung.android.aremojieditor|AR Emoji editor
+ask|com.sec.android.mimage.avatarstickers|AR Emoji stickers
+ask|com.samsung.android.kidsinstaller|Samsung Kids installer
+ask|com.samsung.android.app.parentalcare|Samsung parental controls (NOT if you use them)
+ask|com.microsoft.appmanager|Link to Windows (NOT if you connect the phone to a PC with it)
+ask|com.samsung.android.app.spage|Samsung Free / News (page left of the home screen)
+ask|com.samsung.android.game.gamehome|Samsung Gaming Hub
+ask|com.samsung.android.themestore|Galaxy Themes (NOT if you use a downloaded theme)
+ask|com.microsoft.skydrive|OneDrive (NOT if it backs up your photos or files)
+ask|com.touchtype.swiftkey|SwiftKey keyboard (only if you use another keyboard)
+ask|com.samsung.android.tvplus|Samsung TV Plus
+ask|com.samsung.sree|Samsung Global Goals
+ask|com.samsung.android.arzone|AR Zone
+ask|com.samsung.ecomm.global|Samsung Shop
