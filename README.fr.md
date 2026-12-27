@@ -104,4 +104,4 @@ Ouvrez une [issue](../../issues) avec le modèle du téléphone, les versions d'
 
 ## Licence
 
-[MIT](LICENSE). Projet indépendant, sans lien avec OPPO, Samsung, Google ou AdGuard. ADB n'est pas inclus ; il est téléchargé depuis Google sous sa propre licence. À utiliser à vos risques.
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pour un usage non commercial. Pour un usage commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec OPPO, Samsung, Google ou AdGuard. ADB n'est pas inclus ; il est téléchargé depuis Google sous sa propre licence. À utiliser à vos risques.

@@ -110,6 +110,6 @@ adb shell settings put global window_animation_scale 0.5
 
 ## الترخيص
 
-[MIT](LICENSE). مشروع مستقل لا علاقة له بـ OPPO أو Samsung أو Google أو AdGuard. لا يتضمن المشروع ADB، بل يُنزَّل من Google بموجب ترخيصه الخاص. الاستخدام على مسؤوليتك.
+[PolyForm Noncommercial 1.0.0](LICENSE). مجاني للاستخدام غير التجاري. للاستخدام التجاري، اسأل أولًا عبر [issue](../../issues). مشروع مستقل لا علاقة له بـ OPPO أو Samsung أو Google أو AdGuard. لا يتضمن المشروع ADB، بل يُنزَّل من Google بموجب ترخيصه الخاص. الاستخدام على مسؤوليتك.
 
 </div>

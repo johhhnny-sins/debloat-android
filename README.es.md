@@ -104,4 +104,4 @@ Abre un [issue](../../issues) con el modelo del teléfono, las versiones de Andr
 
 ## Licencia
 
-[MIT](LICENSE). Proyecto independiente, sin relación con OPPO, Samsung, Google ni AdGuard. ADB no está incluido; se descarga de Google con su propia licencia. Úsalo bajo tu propia responsabilidad.
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratis para uso no comercial. Para uso comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con OPPO, Samsung, Google ni AdGuard. ADB no está incluido; se descarga de Google con su propia licencia. Úsalo bajo tu propia responsabilidad.

@@ -154,4 +154,4 @@ Do not post your `saved-….json` file: its name contains your phone's serial nu
 
 ## License
 
-[MIT](LICENSE). Independent project, not affiliated with OPPO, Samsung, Google or AdGuard. ADB is not included; it is downloaded from Google under its own license. Use at your own risk.
+[PolyForm Noncommercial 1.0.0](LICENSE). Free for noncommercial use. For commercial use, ask first in an [issue](../../issues). Independent project, not affiliated with OPPO, Samsung, Google or AdGuard. ADB is not included; it is downloaded from Google under its own license. Use at your own risk.
