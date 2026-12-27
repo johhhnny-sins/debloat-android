@@ -75,6 +75,23 @@
 
 احتفظ بملف `saved-….json`، ففيه سجل ما تغيّر على هاتفك.
 
+## سطر الأوامر
+
+<div dir="ltr">
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+</div>
+
+- `-Apps`: ‏`recommended` أو أسماء الحزم من `apps.txt` أو كلاهما
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+عند استخدام `-Apps` أو `-Settings` لا يطرح السكربت أي أسئلة، ويغيّر فقط ما تحدده.
+
 ## المشكلات
 
 - **ظهور "found: 0":** جرّب كابلًا أو منفذ USB آخر، وافتح قفل الهاتف، واختر وضع نقل الملفات، وتحقق من تصحيح أخطاء USB.

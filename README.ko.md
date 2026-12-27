@@ -73,6 +73,19 @@ Windows 경고가 나타나면 먼저 메모장으로 `debloat.ps1`을 읽어 �
 
 `saved-….json` 파일을 보관하세요. 휴대전화에서 변경한 내용이 저장되어 있습니다.
 
+## 명령줄
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`, `apps.txt`의 패키지 이름 또는 둘 다
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+`-Apps` 또는 `-Settings`를 사용하면 스크립트가 질문하지 않고 지정한 항목만 변경합니다.
+
 ## 문제 해결
 
 - **"found: 0"이 나올 때:** 다른 케이블이나 USB 포트를 써 보고, 잠금을 해제하고, USB 모드를 파일 전송으로 바꾼 뒤 USB 디버깅을 확인하세요.

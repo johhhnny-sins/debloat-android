@@ -73,6 +73,19 @@ Windows PC से अपने Android फ़ोन के पहले से �
 
 `saved-….json` फ़ाइल संभालकर रखें: इसमें आपके फ़ोन पर हुए बदलाव दर्ज हैं।
 
+## कमांड लाइन
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`, `apps.txt` के पैकेज नाम, या दोनों
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+`-Apps` या `-Settings` के साथ स्क्रिप्ट कोई सवाल नहीं पूछती और सिर्फ़ वही बदलती है जो आपने लिखा है।
+
 ## समस्याएँ
 
 - **"found: 0":** दूसरी केबल या USB पोर्ट आज़माएँ, फ़ोन अनलॉक करें, USB मोड को फ़ाइल ट्रांसफ़र पर रखें और USB डीबगिंग जाँचें।

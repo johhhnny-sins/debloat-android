@@ -73,6 +73,19 @@ Branchez le téléphone et ouvrez **Undo.bat**. Les applications désactivées p
 
 Gardez le fichier `saved-….json` : il contient ce qui a été modifié sur votre téléphone.
 
+## Ligne de commande
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`, des noms de paquets de `apps.txt`, ou les deux
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+Avec `-Apps` ou `-Settings`, le script ne pose aucune question et ne modifie que ce que vous indiquez.
+
 ## Problèmes
 
 - **« found: 0 » :** essayez un autre câble ou port USB, déverrouillez le téléphone, choisissez le mode USB transfert de fichiers et vérifiez le débogage USB.

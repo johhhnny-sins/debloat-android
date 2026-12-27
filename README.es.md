@@ -73,6 +73,19 @@ Conecta el teléfono y abre **Undo.bat**. Las aplicaciones que desactivó el scr
 
 Conserva el archivo `saved-….json`: guarda lo que se cambió en tu teléfono.
 
+## Línea de comandos
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`, nombres de paquetes de `apps.txt` o ambos
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+Con `-Apps` o `-Settings`, el script no hace preguntas y cambia solo lo que indiques.
+
 ## Problemas
 
 - **«found: 0»:** prueba otro cable o puerto USB, desbloquea el teléfono, elige el modo USB de transferencia de archivos y revisa la Depuración USB.

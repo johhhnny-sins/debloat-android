@@ -73,6 +73,19 @@ Windows の警告が表示された場合は、先にメモ帳で `debloat.ps1` 
 
 `saved-….json` は削除しないでください。端末で変更した内容が記録されています。
 
+## コマンドライン
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`、`apps.txt` のパッケージ名、またはその両方
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+`-Apps` または `-Settings` を付けると、スクリプトは質問をせず、指定した項目だけを変更します。
+
 ## トラブルシューティング
 
 - **「found: 0」と表示される：** 別のケーブルや USB ポートを試し、ロックを解除し、USB モードをファイル転送にして、USB デバッグを確認してください。

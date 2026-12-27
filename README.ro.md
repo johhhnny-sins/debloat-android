@@ -68,6 +68,19 @@ Leagă telefonul și pornește **Undo.bat**. Aplicațiile oprite de script porne
 
 Nu șterge fișierul `saved-….json`: acolo e ținut minte ce s-a schimbat pe telefonul tău. Fiecare își folosește propria copie a pachetului.
 
+## Linie de comandă
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`, nume de pachete din `apps.txt` sau ambele
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+Cu `-Apps` sau `-Settings`, scriptul nu întreabă nimic și schimbă doar ce ai scris.
+
 ## Probleme
 
 - **„found: 0”:** alt cablu sau alt port USB, telefonul deblocat, modul USB „Transfer fișiere”. Verifică și „Depanare USB”.

@@ -73,6 +73,19 @@
 
 请保留 `saved-….json` 文件，其中记录了对您手机所做的更改。
 
+## 命令行
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Simulate
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Apps recommended,com.heytap.browser -Settings dns,animations
+powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
+```
+
+- `-Apps`: `recommended`、`apps.txt` 中的包名，或两者同时使用
+- `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
+
+使用 `-Apps` 或 `-Settings` 时，脚本不会提问，只更改您列出的内容。
+
 ## 常见问题
 
 - **显示“found: 0”：** 更换数据线或 USB 接口，解锁手机，将 USB 模式设为文件传输，并检查 USB 调试。
