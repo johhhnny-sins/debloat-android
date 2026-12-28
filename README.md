@@ -153,6 +153,8 @@ Open an [issue](../../issues) with your phone model, Android and ColorOS or One 
 
 Do not post your `saved-….json` file: its name contains your phone's serial number.
 
+Questions or ideas? Ask in [Discussions](../../discussions).
+
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free for noncommercial use. For commercial use, ask first in an [issue](../../issues). Independent project, not affiliated with OPPO, Samsung, Google or AdGuard. ADB is not included; it is downloaded from Google under its own license. Use at your own risk.

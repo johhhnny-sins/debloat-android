@@ -159,6 +159,8 @@ Ai alt model? Deschide un [issue](../../issues) cu:
 
 Pentru o aplicație nouă, trimite un pull request cu o linie în `apps.txt`, în forma `ask|nume.pachet|Ce este`. Spune pe ce model ai testat-o. Nu publica fișierul `saved-….json`: numele lui conține seria telefonului.
 
+Ai o întrebare sau o idee? Scrie în [Discussions](../../discussions).
+
 ## Licență
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pentru folosire necomercială. Pentru folosire comercială, anunță întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu OPPO, Samsung, Google sau AdGuard. `adb` nu e inclus: se descarcă de la Google, sub licența lui.

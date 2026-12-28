@@ -134,6 +134,8 @@ adb shell settings put global window_animation_scale 0.5
 
 [issue](../../issues) खोलें और फ़ोन का मॉडल, Android और ColorOS या One UI का वर्शन, क्या चला और क्या नहीं चला, यह लिखें। अपनी `saved-….json` फ़ाइल सार्वजनिक न करें: उसके नाम में फ़ोन का सीरियल नंबर होता है।
 
+कोई सवाल या सुझाव है? [Discussions](../../discussions) में लिखें।
+
 ## लाइसेंस
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। गैर-व्यावसायिक उपयोग के लिए मुफ़्त। व्यावसायिक उपयोग के लिए पहले [issue](../../issues) में पूछें।  स्वतंत्र प्रोजेक्ट, OPPO, Samsung, Google या AdGuard से कोई संबंध नहीं। ADB शामिल नहीं है; यह Google से उसके अपने लाइसेंस के तहत डाउनलोड होता है। अपने जोखिम पर उपयोग करें।

@@ -134,6 +134,8 @@ adb shell settings put global window_animation_scale 0.5
 
 機種名、Android と ColorOS または One UI のバージョン、うまくいった点と失敗した点を [issue](../../issues) に書いてください。`saved-….json` は公開しないでください。ファイル名に端末のシリアル番号が含まれています。
 
+質問やアイデアは [Discussions](../../discussions) へどうぞ。
+
 ## ライセンス
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。非商用利用は無料です。商用利用は事前に [issue](../../issues) でご連絡ください。OPPO、Samsung、Google、AdGuard とは関係のない独立したプロジェクトです。ADB は同梱されておらず、独自のライセンスのもとで Google からダウンロードされます。自己責任でご使用ください。

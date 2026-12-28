@@ -134,6 +134,8 @@ adb shell settings put global window_animation_scale 0.5
 
 휴대전화 모델, Android 및 ColorOS 또는 One UI 버전, 잘된 점과 안 된 점을 [issue](../../issues)로 남겨 주세요. `saved-….json` 파일은 공개하지 마세요. 파일 이름에 휴대전화 일련번호가 들어 있습니다.
 
+질문이나 아이디어는 [Discussions](../../discussions)에 남겨 주세요.
+
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 비상업적 사용은 무료입니다. 상업적으로 사용하려면 먼저 [issue](../../issues)로 문의해 주세요. OPPO, Samsung, Google, AdGuard와 관련 없는 독립 프로젝트입니다. ADB는 포함되어 있지 않으며 Google에서 자체 라이선스에 따라 다운로드됩니다. 사용에 따른 책임은 사용자에게 있습니다.
