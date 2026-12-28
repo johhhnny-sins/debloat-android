@@ -13,7 +13,7 @@ Windows PC से अपने Android फ़ोन के पहले से �
 
 **[ZIP डाउनलोड करें](../../archive/refs/heads/main.zip)**
 
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" height="58"></a>
 
 ## क्या जाँचा गया है
 

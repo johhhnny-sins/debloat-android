@@ -15,7 +15,7 @@ It also starts on other **Galaxy S** models, **realme**, **OnePlus** and other A
 
 **[Download ZIP](../../archive/refs/heads/main.zip)** · **[Instructions for AI agents](AGENTS.md)**
 
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="58"></a>
 
 ## What has been tested
 

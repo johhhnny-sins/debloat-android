@@ -13,7 +13,7 @@ Desactiva desde un PC con Windows las aplicaciones preinstaladas, los anuncios d
 
 **[Descargar ZIP](../../archive/refs/heads/main.zip)**
 
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi" width="340"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="58"></a>
 
 ## Qué se ha probado
 
