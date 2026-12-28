@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# Debloat Android: إيقاف التطبيقات غير المرغوبة عبر ADB، بدون روت وقابل للتراجع
+# إيقاف التطبيقات غير المرغوبة على Android عبر ADB، بدون روت ومع إمكانية التراجع: Debloat Android
 
 ![Debloat Android](images/banner.png)
 
