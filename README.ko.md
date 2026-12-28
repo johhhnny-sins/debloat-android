@@ -13,7 +13,7 @@ Windows PC에서 Android 휴대전화의 기본 설치 앱, 잠금 화면 광고
 
 **[ZIP 다운로드](../../archive/refs/heads/main.zip)**
 
-<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="58"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" width="266"></a>
 
 ## 테스트 현황
 

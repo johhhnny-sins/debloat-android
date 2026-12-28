@@ -13,7 +13,7 @@ Windows PC から、Android スマートフォンのプリインストールア�
 
 **[ZIP をダウンロード](../../archive/refs/heads/main.zip)**
 
-<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="58"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" width="266"></a>
 
 ## テスト状況
 

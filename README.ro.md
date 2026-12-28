@@ -13,7 +13,7 @@ Oprește de pe un PC cu Windows aplicațiile preinstalate, reclamele de pe ecran
 
 **[Descarcă pachetul (ZIP)](../../archive/refs/heads/main.zip)**
 
-<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="58"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" width="327"></a>
 
 ## Ce s-a testat
 
