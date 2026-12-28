@@ -1,6 +1,6 @@
 # Debloat Android: Remove Bloatware with ADB, No Root, Reversible
 
-![Debloat Android: preinstalled apps, ads and trackers turned off, calls, messages and banking left on](images/banner.png)
+![Two hands holding a phone: ads and trackers off, calls on](images/banner.png)
 
 **English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -156,3 +156,5 @@ Do not post your `saved-….json` file: its name contains your phone's serial nu
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free for noncommercial use. For commercial use, ask first in an [issue](../../issues). Independent project, not affiliated with OPPO, Samsung, Google or AdGuard. ADB is not included; it is downloaded from Google under its own license. Use at your own risk.
+
+The banner uses a photo from [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

@@ -1,6 +1,6 @@
 # Debloat Android: ADB से फ़ालतू ऐप बंद करें, बिना रूट, वापस बदलने योग्य
 
-![Debloat Android](images/banner.png)
+![फ़ोन पकड़े हुए दो हाथ: विज्ञापन और ट्रैकर बंद, कॉल चालू](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -137,3 +137,5 @@ adb shell settings put global window_animation_scale 0.5
 ## लाइसेंस
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। गैर-व्यावसायिक उपयोग के लिए मुफ़्त। व्यावसायिक उपयोग के लिए पहले [issue](../../issues) में पूछें।  स्वतंत्र प्रोजेक्ट, OPPO, Samsung, Google या AdGuard से कोई संबंध नहीं। ADB शामिल नहीं है; यह Google से उसके अपने लाइसेंस के तहत डाउनलोड होता है। अपने जोखिम पर उपयोग करें।
+
+बैनर की फ़ोटो [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/) से ली गई है और उस पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।

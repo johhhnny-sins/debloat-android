@@ -1,6 +1,6 @@
 # Debloat Android：ADB で不要なプリインストールアプリを無効化（root 不要・元に戻せます）
 
-![Debloat Android](images/banner.png)
+![スマートフォンを持つ両手：広告とトラッカーはオフ、通話はオン](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **日本語** · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -137,3 +137,5 @@ adb shell settings put global window_animation_scale 0.5
 ## ライセンス
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。非商用利用は無料です。商用利用は事前に [issue](../../issues) でご連絡ください。OPPO、Samsung、Google、AdGuard とは関係のない独立したプロジェクトです。ADB は同梱されておらず、独自のライセンスのもとで Google からダウンロードされます。自己責任でご使用ください。
+
+バナーの写真は [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

@@ -2,7 +2,7 @@
 
 # إيقاف التطبيقات غير المرغوبة على Android عبر ADB، بدون روت ومع إمكانية التراجع: Debloat Android
 
-![Debloat Android](images/banner.png)
+![يدان تمسكان هاتفًا: الإعلانات وأدوات التتبع متوقفة والمكالمات مفعّلة](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · **العربية** · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -151,5 +151,7 @@ adb shell settings put global window_animation_scale 0.5
 ## الترخيص
 
 [PolyForm Noncommercial 1.0.0](LICENSE). مجاني للاستخدام غير التجاري. للاستخدام التجاري، اسأل أولًا عبر [issue](../../issues). مشروع مستقل لا علاقة له بـ OPPO أو Samsung أو Google أو AdGuard. لا يتضمن المشروع ADB، بل يُنزَّل من Google بموجب ترخيصه الخاص. الاستخدام على مسؤوليتك.
+
+صورة اللافتة من [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

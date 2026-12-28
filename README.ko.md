@@ -1,6 +1,6 @@
 # Debloat Android: ADB로 불필요한 기본 앱 끄기, 루팅 불필요, 되돌리기 가능
 
-![Debloat Android](images/banner.png)
+![휴대전화를 든 두 손: 광고와 추적기는 꺼짐, 통화는 켜짐](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Română](README.ro.md)
 
@@ -137,3 +137,5 @@ adb shell settings put global window_animation_scale 0.5
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 비상업적 사용은 무료입니다. 상업적으로 사용하려면 먼저 [issue](../../issues)로 문의해 주세요. OPPO, Samsung, Google, AdGuard와 관련 없는 독립 프로젝트입니다. ADB는 포함되어 있지 않으며 Google에서 자체 라이선스에 따라 다운로드됩니다. 사용에 따른 책임은 사용자에게 있습니다.
+
+배너 사진은 [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)에서 가져왔으며 [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)가 적용됩니다.

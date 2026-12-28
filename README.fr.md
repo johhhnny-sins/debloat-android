@@ -1,6 +1,6 @@
 # Debloat Android : supprimer les bloatwares avec ADB, sans root et réversible
 
-![Debloat Android](images/banner.png)
+![Deux mains tiennent un téléphone : publicités et traqueurs désactivés, appels activés](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · **Français** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -137,3 +137,5 @@ Ouvrez une [issue](../../issues) avec le modèle du téléphone, les versions d'
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pour un usage non commercial. Pour un usage commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec OPPO, Samsung, Google ou AdGuard. ADB n'est pas inclus ; il est téléchargé depuis Google sous sa propre licence. À utiliser à vos risques.
+
+La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).

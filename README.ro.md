@@ -1,6 +1,6 @@
 # Debloat Android: scoate aplicațiile inutile cu ADB, fără root, reversibil
 
-![Debloat Android: aplicațiile inutile și reclamele oprite, apelurile, mesajele și banca pornite](images/banner.png)
+![Două mâini țin un telefon: reclamele și urmărirea oprite, apelurile pornite](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
@@ -164,3 +164,5 @@ Pentru o aplicație nouă, trimite un pull request cu o linie în `apps.txt`, î
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pentru folosire necomercială. Pentru folosire comercială, anunță întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu OPPO, Samsung, Google sau AdGuard. `adb` nu e inclus: se descarcă de la Google, sub licența lui.
 
 Folosești pachetul pe răspunderea ta. Citește fiecare întrebare înainte să răspunzi.
+
+Bannerul folosește o poză de pe [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), care rămâne sub [licența Pixabay](https://pixabay.com/service/license-summary/).
