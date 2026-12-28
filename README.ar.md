@@ -152,6 +152,6 @@ adb shell settings put global window_animation_scale 0.5
 
 [PolyForm Noncommercial 1.0.0](LICENSE). مجاني للاستخدام غير التجاري. للاستخدام التجاري، اسأل أولًا عبر [issue](../../issues). مشروع مستقل لا علاقة له بـ OPPO أو Samsung أو Google أو AdGuard. لا يتضمن المشروع ADB، بل يُنزَّل من Google بموجب ترخيصه الخاص. الاستخدام على مسؤوليتك.
 
-صورة اللافتة من [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
+صورتا اللافتة ([الصورة الرئيسية](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/) و[يد بإبهام مرفوع](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)) من Pixabay، وتبقيان خاضعتين لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

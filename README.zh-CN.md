@@ -138,4 +138,4 @@ adb shell settings put global window_animation_scale 0.5
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。非商业用途免费。商业用途请先通过 [issue](../../issues) 联系。独立项目，与 OPPO、三星、Google 或 AdGuard 无关。本项目不包含 ADB，ADB 从 Google 下载并适用其自身许可。使用风险由您自行承担。
 
-横幅中的照片来自 [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)，仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。
+横幅中的两张照片来自 Pixabay（[主图](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)、[竖起大拇指的手](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)），仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。

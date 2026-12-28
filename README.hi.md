@@ -138,4 +138,4 @@ adb shell settings put global window_animation_scale 0.5
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। गैर-व्यावसायिक उपयोग के लिए मुफ़्त। व्यावसायिक उपयोग के लिए पहले [issue](../../issues) में पूछें।  स्वतंत्र प्रोजेक्ट, OPPO, Samsung, Google या AdGuard से कोई संबंध नहीं। ADB शामिल नहीं है; यह Google से उसके अपने लाइसेंस के तहत डाउनलोड होता है। अपने जोखिम पर उपयोग करें।
 
-बैनर की फ़ोटो [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/) से ली गई है और उस पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।
+बैनर की दोनों फ़ोटो ([मुख्य फ़ोटो](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), [अंगूठा दिखाता हाथ](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)) Pixabay से ली गई हैं और उन पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।

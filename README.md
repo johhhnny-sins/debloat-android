@@ -157,4 +157,4 @@ Do not post your `saved-….json` file: its name contains your phone's serial nu
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free for noncommercial use. For commercial use, ask first in an [issue](../../issues). Independent project, not affiliated with OPPO, Samsung, Google or AdGuard. ADB is not included; it is downloaded from Google under its own license. Use at your own risk.
 
-The banner uses a photo from [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
+The banner uses two photos from Pixabay ([main photo](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), [thumbs-up](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), which stay under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

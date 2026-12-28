@@ -138,4 +138,4 @@ adb shell settings put global window_animation_scale 0.5
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。非商用利用は無料です。商用利用は事前に [issue](../../issues) でご連絡ください。OPPO、Samsung、Google、AdGuard とは関係のない独立したプロジェクトです。ADB は同梱されておらず、独自のライセンスのもとで Google からダウンロードされます。自己責任でご使用ください。
 
-バナーの写真は [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。
+バナーの写真 2 点（[メイン写真](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/)、[親指を立てた手](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)）は Pixabay のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

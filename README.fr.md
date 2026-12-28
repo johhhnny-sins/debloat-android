@@ -138,4 +138,4 @@ Ouvrez une [issue](../../issues) avec le modèle du téléphone, les versions d'
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pour un usage non commercial. Pour un usage commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec OPPO, Samsung, Google ou AdGuard. ADB n'est pas inclus ; il est téléchargé depuis Google sous sa propre licence. À utiliser à vos risques.
 
-La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).
+La bannière utilise deux photos de Pixabay ([photo principale](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), [pouce levé](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), qui restent soumises à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).

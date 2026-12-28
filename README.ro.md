@@ -165,4 +165,4 @@ Pentru o aplicație nouă, trimite un pull request cu o linie în `apps.txt`, î
 
 Folosești pachetul pe răspunderea ta. Citește fiecare întrebare înainte să răspunzi.
 
-Bannerul folosește o poză de pe [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), care rămâne sub [licența Pixabay](https://pixabay.com/service/license-summary/).
+Bannerul folosește două poze de pe Pixabay ([poza principală](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), [mâna cu degetul mare ridicat](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), care rămân sub [licența Pixabay](https://pixabay.com/service/license-summary/).

@@ -138,4 +138,4 @@ Abre un [issue](../../issues) con el modelo del teléfono, las versiones de Andr
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratis para uso no comercial. Para uso comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con OPPO, Samsung, Google ni AdGuard. ADB no está incluido; se descarga de Google con su propia licencia. Úsalo bajo tu propia responsabilidad.
 
-El banner usa una foto de [Pixabay](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), que sigue sujeta a la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).
+El banner usa dos fotos de Pixabay ([foto principal](https://pixabay.com/photos/smartphone-phone-typing-key-in-431231/), [pulgar hacia arriba](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), que siguen sujetas a la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).
