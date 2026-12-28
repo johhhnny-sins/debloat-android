@@ -26,13 +26,19 @@ Désactivez depuis un PC Windows les applications préinstallées, les publicit�
 
 Les questions du script sont en anglais : répondez `y` (oui) ou `n` (non).
 
-## Ce qu'il vous faut
+## Prérequis et dépendances
 
-- Un PC sous Windows 10 ou 11 et une connexion internet
-- Un câble USB de données, pas un câble de charge seule
-- Une sauvegarde de vos photos importantes
+| Élément | Obligatoire ? | Où le trouver |
+|---|---|---|
+| Windows 10 ou 11 | Oui |  |
+| Windows PowerShell 5.1 | Oui | Fourni avec Windows |
+| Téléphone Android avec le débogage USB activé | Oui | Voir l'étape 1 |
+| Câble USB de données | Oui | Un câble de charge seule ne convient pas |
+| ADB (Android SDK Platform-Tools) | Oui | Téléchargé depuis Google dans le dossier `platform-tools` au premier lancement |
+| Connexion Internet | Au premier lancement | Pour télécharger ADB |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | Facultatif | Avec `PC-Extras.bat` |
 
-Au premier lancement, `adb` est téléchargé automatiquement depuis Google.
+Inutile d'installer Python, Node.js ou Java, ni de rooter le téléphone. Avant de commencer, sauvegardez vos photos importantes. Sous macOS ou Linux, utilisez les commandes ADB manuelles plus bas.
 
 ## 1. Préparer le téléphone
 
@@ -85,6 +91,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 Avec `-Apps` ou `-Settings`, le script ne pose aucune question et ne modifie que ce que vous indiquez.
+
+## Avec Claude Code, Codex ou une autre IA en ligne de commande
+
+[`AGENTS.md`](AGENTS.md) (en anglais) explique à l'agent comment lancer le script sans risque. Codex le lit automatiquement et Claude Code le charge par `CLAUDE.md`. Avec un autre outil, demandez-lui d'abord de lire `AGENTS.md`.
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+Lancez votre outil dans ce dossier, puis collez :
+
+> Lis AGENTS.md. Mon téléphone Android est branché en USB. Lance la simulation, explique-moi à quoi sert chaque application et demande-moi mon accord avant de modifier quoi que ce soit.
 
 ## Problèmes
 

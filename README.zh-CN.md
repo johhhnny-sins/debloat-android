@@ -26,13 +26,19 @@
 
 脚本中的提问为英文：输入 `y`（是）或 `n`（否）。
 
-## 准备工作
+## 环境要求与依赖
 
-- 一台可联网的 Windows 10 或 11 电脑
-- 支持数据传输的 USB 线（仅充电的线不行）
-- 备份好重要照片
+| 项目 | 是否必需 | 如何获得 |
+|---|---|---|
+| Windows 10 或 11 | 必需 |  |
+| Windows PowerShell 5.1 | 必需 | Windows 自带 |
+| 已打开 USB 调试的安卓手机 | 必需 | 按下面第 1 步设置 |
+| USB 数据线 | 必需 | 仅能充电的线不行 |
+| ADB (Android SDK Platform-Tools) | 必需 | 首次运行时自动从 Google 下载到 `platform-tools` 文件夹 |
+| 网络连接 | 仅首次运行 | 用于下载 ADB |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | 可选 | 运行 `PC-Extras.bat` |
 
-首次运行时，会自动从 Google 下载 `adb`。
+无需安装 Python、Node.js 或 Java，手机也不用 Root。开始前请先备份重要照片。macOS 或 Linux 用户请使用下面的手动 ADB 命令。
 
 ## 1. 设置手机
 
@@ -85,6 +91,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 使用 `-Apps` 或 `-Settings` 时，脚本不会提问，只更改您列出的内容。
+
+## 搭配 Claude Code、Codex 或其他 AI 命令行工具使用
+
+[`AGENTS.md`](AGENTS.md)（英文）写明了 AI 代理如何安全地运行脚本。Codex 会自动读取，Claude Code 通过 `CLAUDE.md` 读取；使用其他工具时，请先让它阅读 `AGENTS.md`。
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+在该文件夹中启动你的工具，然后粘贴：
+
+> 请阅读 AGENTS.md。我的安卓手机已通过 USB 连接。先运行模拟，说明每个应用的用途，在更改任何内容之前先问我。
 
 ## 常见问题
 

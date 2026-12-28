@@ -26,13 +26,19 @@ Desactiva desde un PC con Windows las aplicaciones preinstaladas, los anuncios d
 
 Las preguntas del script están en inglés: responde `y` (sí) o `n` (no).
 
-## Qué necesitas
+## Requisitos y dependencias
 
-- Un PC con Windows 10 u 11 e internet
-- Un cable USB de datos, no uno solo de carga
-- Una copia de seguridad de tus fotos importantes
+| Qué | ¿Obligatorio? | Cómo se consigue |
+|---|---|---|
+| Windows 10 u 11 | Sí |  |
+| Windows PowerShell 5.1 | Sí | Viene con Windows |
+| Teléfono Android con la depuración USB activada | Sí | Se explica en el paso 1 |
+| Cable USB de datos | Sí | Uno que solo carga no sirve |
+| ADB (Android SDK Platform-Tools) | Sí | Se descarga de Google en la carpeta `platform-tools` la primera vez que lo ejecutas |
+| Conexión a internet | Solo la primera vez | Para descargar ADB |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | Opcional | Con `PC-Extras.bat` |
 
-La primera vez, `adb` se descarga automáticamente desde Google.
+No hace falta instalar Python, Node.js ni Java, ni rootear el teléfono. Antes de empezar, haz una copia de tus fotos importantes. En macOS o Linux, usa los comandos ADB manuales de más abajo.
 
 ## 1. Prepara el teléfono
 
@@ -85,6 +91,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 Con `-Apps` o `-Settings`, el script no hace preguntas y cambia solo lo que indiques.
+
+## Úsalo con Claude Code, Codex u otra IA de terminal
+
+[`AGENTS.md`](AGENTS.md) (en inglés) le explica al agente cómo ejecutar el script sin riesgos. Codex lo lee automáticamente y Claude Code lo carga a través de `CLAUDE.md`. Con cualquier otra herramienta, pídele primero que lea `AGENTS.md`.
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+Abre tu herramienta en esa carpeta y pega esto:
+
+> Lee AGENTS.md. Mi teléfono Android está conectado por USB. Ejecuta la simulación, explícame qué hace cada aplicación y pregúntame antes de cambiar nada.
 
 ## Problemas
 

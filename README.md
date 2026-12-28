@@ -41,19 +41,20 @@ It also starts on other **Galaxy S** models, **realme**, **OnePlus** and other A
 
 The full app list is in [`apps.txt`](apps.txt). Delete a line to skip that app.
 
-## Dependencies
+## Prerequisites and dependencies
 
-| Dependency | Needed? | How you get it |
+| What | Needed? | How you get it |
 |---|---|---|
 | Windows 10 or 11 | Yes | |
 | Windows PowerShell 5.1 | Yes | Included in Windows |
 | ADB (Android SDK Platform-Tools) | Yes | Downloaded from Google on first run into `platform-tools` |
+| Android phone with USB debugging on | Yes | See [Quick start](#quick-start) |
 | USB data cable | Yes | A charge-only cable does not work |
 | Internet connection | First run | For the ADB download |
 | [scrcpy](https://github.com/Genymobile/scrcpy) | Optional | `PC-Extras.bat`, or `winget install --id Genymobile.scrcpy -e` |
 | [LocalSend](https://localsend.org) | Optional | `PC-Extras.bat`, or `winget install --id LocalSend.LocalSend -e` |
 
-No Python, Node.js or Java. On macOS or Linux, use the [manual commands](#manual-adb-commands).
+You do not need Python, Node.js, Java or root. On macOS or Linux, use the [manual commands](#manual-adb-commands).
 
 ## Quick start
 
@@ -104,7 +105,7 @@ With `-Apps` or `-Settings`, the script asks no questions and changes only what 
 [`AGENTS.md`](AGENTS.md) tells the agent how to run the script safely. Codex reads it automatically, and Claude Code loads it through `CLAUDE.md`. In Gemini CLI or any other tool, ask it to read `AGENTS.md` first.
 
 ```
-git clone <repository URL>
+git clone https://github.com/johhhnny-sins/debloat-android
 cd debloat-android
 ```
 

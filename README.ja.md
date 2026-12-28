@@ -26,13 +26,19 @@ Windows PC から、Android スマートフォンのプリインストールア�
 
 スクリプトの質問は英語です。`y`（はい）または `n`（いいえ）で答えてください。
 
-## 必要なもの
+## 動作環境と必要なもの
 
-- インターネットに接続した Windows 10 または 11 の PC
-- データ転送対応の USB ケーブル（充電専用は不可）
-- 大切な写真のバックアップ
+| 項目 | 必須 | 入手方法 |
+|---|---|---|
+| Windows 10 または 11 | 必須 |  |
+| Windows PowerShell 5.1 | 必須 | Windows に標準で入っています |
+| USB デバッグを有効にした Android スマートフォン | 必須 | 設定方法は手順 1 を参照 |
+| データ通信対応の USB ケーブル | 必須 | 充電専用ケーブルは使えません |
+| ADB (Android SDK Platform-Tools) | 必須 | 初回実行時に Google から `platform-tools` フォルダーへ自動でダウンロードされます |
+| インターネット接続 | 初回のみ | ADB のダウンロードに使います |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | 任意 | `PC-Extras.bat` でインストールできます |
 
-初回起動時に `adb` が Google から自動でダウンロードされます。
+Python、Node.js、Java のインストールも、root 化も必要ありません。始める前に、大切な写真をバックアップしてください。macOS や Linux では、下の手動 ADB コマンドを使ってください。
 
 ## 1. スマートフォンの準備
 
@@ -85,6 +91,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 `-Apps` または `-Settings` を付けると、スクリプトは質問をせず、指定した項目だけを変更します。
+
+## Claude Code、Codex などの AI CLI で使う
+
+[`AGENTS.md`](AGENTS.md)（英語）に、AI エージェントがスクリプトを安全に実行するための手順をまとめています。Codex は自動で読み込み、Claude Code は `CLAUDE.md` 経由で読み込みます。ほかのツールでは、最初に `AGENTS.md` を読むよう指示してください。
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+このフォルダーでツールを起動し、次の文を貼り付けます。
+
+> AGENTS.md を読んでください。Android スマートフォンを USB で接続しています。まずシミュレーションを実行し、各アプリの役割を説明してください。変更する前に必ず確認してください。
 
 ## トラブルシューティング
 

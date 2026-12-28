@@ -1,10 +1,10 @@
-# Debloat Android
+# Debloat Android: scoate aplicațiile inutile cu ADB, fără root, reversibil
 
 ![Debloat Android: aplicațiile inutile și reclamele oprite, apelurile, mesajele și banca pornite](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
-Oprește aplicațiile inutile, reclamele și o parte din telemetrie. **Nu șterge nimic** și nu cere root. Tot ce schimbă scriptul se poate anula.
+Oprește de pe un PC cu Windows aplicațiile preinstalate, reclamele de pe ecranul blocat, urmărirea și o parte din telemetria telefonului tău Android. Folosește ADB, **nu cere root**, **nu șterge nimic** și se anulează cu un clic.
 
 **Telefoane folosite:**
 
@@ -15,15 +15,30 @@ Oprește aplicațiile inutile, reclamele și o parte din telemetrie. **Nu șterg
 
 <a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/F%C4%83--mi_cinste_cu_o_cafea-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Fă-mi cinste cu o cafea pe Ko-fi" width="420"></a>
 
-**Cât e testat:** aceleași comenzi au fost aplicate pe un OPPO Reno 13 (Android 16, ColorOS 16). Scriptul a fost rulat cap-coadă, cu anulare, pe un telefon simulat. Pe un Samsung Galaxy S22 Ultra (Android 16), scriptul a oprit 18 aplicații și telefonul n-a refuzat niciuna; acolo nu au fost rulate setările și anularea. Pornește și pe alte modele Galaxy S, OPPO, realme și OnePlus, dar acolo nu a fost testat. Pe alte telefoane Android îți dă un avertisment și propune doar aplicațiile pe care le găsește. Întrebările scriptului sunt în engleză; răspunzi cu `y` sau `d` (da) și `n` (nu).
+## Ce s-a testat
 
-## Ce îți trebuie
+| Telefon | Stare |
+|---|---|
+| OPPO Reno 13, Android 16, ColorOS 16 | Aceleași schimbări au fost făcute manual, prin ADB. Scriptul a rulat pe el doar în modul de simulare. |
+| Samsung Galaxy S22 Ultra (SM-S908B), Android 16 | Scriptul a oprit 18 aplicații și telefonul nu a refuzat niciuna. Setările și anularea nu au fost rulate pe el. |
+| Telefon simulat | Rulare completă și anulare completă |
+| Alte modele Samsung Galaxy S, OPPO, realme, OnePlus, Xiaomi, Pixel etc. | Netestat. Scriptul propune doar aplicațiile pe care le găsește pe telefon. |
 
-- PC cu Windows 10 sau 11 și internet
-- cablu USB care transferă date, nu doar încarcă
-- o copie a pozelor importante, ca înainte de orice umblat la telefon
+Întrebările scriptului sunt în engleză: răspunzi cu `y` sau `d` (da) și `n` (nu).
 
-Programul `adb` se descarcă singur de la Google la prima pornire, în folderul pachetului.
+## Cerințe și dependențe
+
+| Ce | Obligatoriu? | De unde îl iei |
+|---|---|---|
+| Windows 10 sau 11 | Da |  |
+| Windows PowerShell 5.1 | Da | Vine cu Windows |
+| Telefon Android cu Depanarea USB pornită | Da | Vezi pasul 1 |
+| Cablu USB de date | Da | Unul care doar încarcă nu merge |
+| ADB (Android SDK Platform-Tools) | Da | Se descarcă singur de la Google, în folderul `platform-tools`, la prima pornire |
+| Internet | Doar la prima pornire | Pentru descărcarea ADB |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | Opțional | Cu `PC-Extras.bat` |
+
+Nu instalezi Python, Node.js sau Java și nu ai nevoie de root. Înainte să începi, fă o copie a pozelor importante. Pe macOS sau Linux, folosește comenzile din „Procedura manuală”.
 
 ## 1. Pregătește telefonul
 
@@ -80,6 +95,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 Cu `-Apps` sau `-Settings`, scriptul nu întreabă nimic și schimbă doar ce ai scris.
+
+## Cu Claude Code, Codex sau alt AI din terminal
+
+[`AGENTS.md`](AGENTS.md) (în engleză) îi explică agentului cum rulează scriptul în siguranță. Codex îl citește singur, iar Claude Code îl încarcă prin `CLAUDE.md`. În orice alt program, cere-i întâi să citească `AGENTS.md`.
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+Pornește programul în folderul acela, apoi lipește:
+
+> Citește AGENTS.md. Telefonul meu Android e legat prin USB. Rulează simularea, explică-mi ce face fiecare aplicație și întreabă-mă înainte să schimbi ceva.
 
 ## Probleme
 

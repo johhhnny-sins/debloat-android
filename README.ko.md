@@ -26,13 +26,19 @@ Windows PC에서 Android 휴대전화의 기본 설치 앱, 잠금 화면 광고
 
 스크립트의 질문은 영어로 나옵니다. `y`(예) 또는 `n`(아니요)으로 답하세요.
 
-## 준비물
+## 요구 사항 및 의존성
 
-- 인터넷에 연결된 Windows 10 또는 11 PC
-- 데이터 전송용 USB 케이블(충전 전용은 안 됨)
-- 중요한 사진 백업
+| 항목 | 필수 여부 | 준비 방법 |
+|---|---|---|
+| Windows 10 또는 11 | 필수 |  |
+| Windows PowerShell 5.1 | 필수 | Windows에 기본 포함 |
+| USB 디버깅을 켠 Android 휴대전화 | 필수 | 아래 1단계 참고 |
+| 데이터 전송용 USB 케이블 | 필수 | 충전 전용 케이블은 사용할 수 없습니다 |
+| ADB (Android SDK Platform-Tools) | 필수 | 처음 실행할 때 Google에서 `platform-tools` 폴더로 자동으로 내려받습니다 |
+| 인터넷 연결 | 첫 실행 때만 | ADB를 내려받는 데 사용합니다 |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | 선택 | `PC-Extras.bat`으로 설치 |
 
-처음 실행할 때 `adb`가 Google에서 자동으로 다운로드됩니다.
+Python, Node.js, Java를 설치하거나 휴대전화를 루팅할 필요가 없습니다. 시작하기 전에 중요한 사진을 백업해 두세요. macOS나 Linux에서는 아래의 수동 ADB 명령을 사용하세요.
 
 ## 1. 휴대전화 준비
 
@@ -85,6 +91,19 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 `-Apps` 또는 `-Settings`를 사용하면 스크립트가 질문하지 않고 지정한 항목만 변경합니다.
+
+## Claude Code, Codex 등 AI CLI와 함께 사용하기
+
+[`AGENTS.md`](AGENTS.md)(영문)에는 AI 에이전트가 스크립트를 안전하게 실행하는 방법이 적혀 있습니다. Codex는 이 파일을 자동으로 읽고, Claude Code는 `CLAUDE.md`를 통해 읽습니다. 다른 도구에서는 먼저 `AGENTS.md`를 읽으라고 요청하세요.
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+해당 폴더에서 도구를 실행한 뒤 다음을 붙여 넣으세요.
+
+> AGENTS.md를 읽어 줘. 내 Android 휴대전화가 USB로 연결되어 있어. 시뮬레이션을 실행해서 각 앱이 무슨 일을 하는지 설명하고, 무엇이든 바꾸기 전에 나에게 먼저 물어봐.
 
 ## 문제 해결
 

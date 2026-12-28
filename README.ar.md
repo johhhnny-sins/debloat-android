@@ -28,13 +28,19 @@
 
 أسئلة السكربت بالإنجليزية: أجب بـ `y` (نعم) أو `n` (لا).
 
-## ما تحتاج إليه
+## المتطلبات والاعتماديات
 
-- حاسوب بنظام Windows 10 أو 11 واتصال بالإنترنت
-- كابل USB لنقل البيانات، وليس للشحن فقط
-- نسخة احتياطية من صورك المهمة
+| المطلوب | ضروري؟ | كيف تحصل عليه |
+|---|---|---|
+| Windows 10 أو 11 | نعم |  |
+| Windows PowerShell 5.1 | نعم | موجود في Windows |
+| هاتف Android مع تفعيل تصحيح أخطاء USB | نعم | موضّح في الخطوة 1 |
+| كابل USB ينقل البيانات | نعم | الكابل المخصص للشحن فقط لا يعمل |
+| ADB (Android SDK Platform-Tools) | نعم | يُنزَّل تلقائيًا من Google إلى مجلد `platform-tools` عند أول تشغيل |
+| اتصال بالإنترنت | عند أول تشغيل فقط | لتنزيل ADB |
+| [scrcpy](https://github.com/Genymobile/scrcpy), [LocalSend](https://localsend.org) | اختياري | عبر `PC-Extras.bat` |
 
-يُنزَّل `adb` تلقائيًا من Google عند أول تشغيل.
+لا حاجة إلى تثبيت Python أو Node.js أو Java، ولا إلى روت. احتفظ بنسخة احتياطية من صورك المهمة قبل البدء. على macOS أو Linux استخدم أوامر ADB اليدوية أدناه.
 
 ## 1. جهّز الهاتف
 
@@ -91,6 +97,23 @@ powershell -ExecutionPolicy Bypass -File .\debloat.ps1 -Undo
 - `-Settings`: `dns`, `animations`, `lockscreen`, `leftpage`
 
 عند استخدام `-Apps` أو `-Settings` لا يطرح السكربت أي أسئلة، ويغيّر فقط ما تحدده.
+
+## الاستخدام مع Claude Code أو Codex أو أي أداة ذكاء اصطناعي أخرى في الطرفية
+
+يشرح ملف [`AGENTS.md`](AGENTS.md) (بالإنجليزية) للوكيل كيف يشغّل السكربت بأمان. يقرؤه Codex تلقائيًا، ويقرؤه Claude Code من خلال `CLAUDE.md`. أما مع الأدوات الأخرى فاطلب منها قراءة `AGENTS.md` أولًا.
+
+<div dir="ltr">
+
+```
+git clone https://github.com/johhhnny-sins/debloat-android
+cd debloat-android
+```
+
+</div>
+
+شغّل أداتك داخل هذا المجلد، ثم الصق ما يلي:
+
+> اقرأ AGENTS.md. هاتفي Android موصول عبر USB. شغّل المحاكاة، واشرح لي وظيفة كل تطبيق، واسألني قبل أن تغيّر أي شيء.
 
 ## المشكلات
 
