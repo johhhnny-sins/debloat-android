@@ -40,3 +40,5 @@ Undo: `powershell -NoProfile -ExecutionPolicy Bypass -File debloat.ps1 -Undo`
 - Keep `debloat.ps1` ASCII-only and compatible with PowerShell 5.1.
 - Every change made to the phone must be saved before or as it happens, so that `-Undo` can revert it.
 - Test with `-Simulate` first.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.
