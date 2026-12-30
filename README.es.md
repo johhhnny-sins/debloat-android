@@ -107,6 +107,16 @@ Abre tu herramienta en esa carpeta y pega esto:
 
 > Lee AGENTS.md. Mi teléfono Android está conectado por USB. Ejecuta la simulación, explícame qué hace cada aplicación y pregúntame antes de cambiar nada.
 
+## Comparación con otras herramientas
+
+| Herramienta | Descarga para Windows | Funciona en |
+|---|---|---|
+| **Debloat Android** | **1,2 MB** | PC, mediante ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, mediante ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Teléfono, con Shizuku |
+
+Comprobado el 30 de diciembre de 2026. Las dos primeras necesitan ADB de Google aparte; esta herramienta lo descarga por ti. UAD-ng y Canta cubren más aplicaciones y marcas.
+
 ## Problemas
 
 - **«found: 0»:** prueba otro cable o puerto USB, desbloquea el teléfono, elige el modo USB de transferencia de archivos y revisa la Depuración USB.

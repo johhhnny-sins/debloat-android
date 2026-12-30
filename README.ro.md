@@ -111,6 +111,16 @@ Pornește programul în folderul acela, apoi lipește:
 
 > Citește AGENTS.md. Telefonul meu Android e legat prin USB. Rulează simularea, explică-mi ce face fiecare aplicație și întreabă-mă înainte să schimbi ceva.
 
+## Față de alte programe
+
+| Unealtă | Descărcare pentru Windows | Rulează pe |
+|---|---|---|
+| **Debloat Android** | **1,2 MB** | PC, prin ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, prin ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Telefon, cu Shizuku |
+
+Verificat pe 30 decembrie 2026. Primele două au nevoie separat de ADB, de la Google; unealta aceasta îl descarcă singură. UAD-ng și Canta acoperă mai multe aplicații și mărci.
+
 ## Probleme
 
 - **„found: 0”:** alt cablu sau alt port USB, telefonul deblocat, modul USB „Transfer fișiere”. Verifică și „Depanare USB”.

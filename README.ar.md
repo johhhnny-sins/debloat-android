@@ -117,6 +117,16 @@ cd debloat-android
 
 > اقرأ AGENTS.md. هاتفي Android موصول عبر USB. شغّل المحاكاة، واشرح لي وظيفة كل تطبيق، واسألني قبل أن تغيّر أي شيء.
 
+## مقارنة بأدوات أخرى
+
+| الأداة | حجم التنزيل لنظام Windows | تعمل على |
+|---|---|---|
+| **Debloat Android** | **1.2 MB** | الحاسوب عبر ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | الحاسوب عبر ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | الهاتف مع Shizuku |
+
+جرى التحقق في 30 ديسمبر 2026. تحتاج الأداتان الأوليان إلى تنزيل ADB من Google على حدة، وهذه الأداة تنزّله لك. تغطي UAD-ng وCanta تطبيقات وعلامات تجارية أكثر.
+
 ## المشكلات
 
 - **ظهور "found: 0":** جرّب كابلًا أو منفذ USB آخر، وافتح قفل الهاتف، واختر وضع نقل الملفات، وتحقق من تصحيح أخطاء USB.

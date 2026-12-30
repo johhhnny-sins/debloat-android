@@ -107,6 +107,16 @@ cd debloat-android
 
 > AGENTS.md를 읽어 줘. 내 Android 휴대전화가 USB로 연결되어 있어. 시뮬레이션을 실행해서 각 앱이 무슨 일을 하는지 설명하고, 무엇이든 바꾸기 전에 나에게 먼저 물어봐.
 
+## 다른 도구와 비교
+
+| 도구 | Windows용 다운로드 | 실행 위치 |
+|---|---|---|
+| **Debloat Android** | **1.2 MB** | PC, ADB 사용 |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, ADB 사용 |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | 휴대전화, Shizuku 필요 |
+
+2026년 12월 30일에 확인했습니다. 위의 두 도구에는 Google의 ADB가 따로 필요하며, 이 도구는 자동으로 내려받습니다. UAD-ng와 Canta는 더 많은 앱과 제조사를 다룹니다.
+
 ## 문제 해결
 
 - **"found: 0"이 나올 때:** 다른 케이블이나 USB 포트를 써 보고, 잠금을 해제하고, USB 모드를 파일 전송으로 바꾼 뒤 USB 디버깅을 확인하세요.

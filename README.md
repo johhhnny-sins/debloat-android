@@ -133,6 +133,16 @@ adb shell settings put global window_animation_scale 0.5
 
 `disable-user` turns an app off and `enable` turns it back on. Write down the old value of a setting (`settings get`) before you change it.
 
+## How it compares
+
+| Tool | Download for Windows | Runs on |
+|---|---|---|
+| **Debloat Android** | **1.2 MB** | PC, over ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, over ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | Phone, with Shizuku |
+
+Checked on 30 December 2026. ADB from Google is a separate download for the first two; this tool fetches it for you. UAD-ng and Canta cover more apps and brands.
+
 ## FAQ
 
 **Do I need root or an unlocked bootloader?** No.

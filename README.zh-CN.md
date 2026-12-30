@@ -107,6 +107,16 @@ cd debloat-android
 
 > 请阅读 AGENTS.md。我的安卓手机已通过 USB 连接。先运行模拟，说明每个应用的用途，在更改任何内容之前先问我。
 
+## 与其他工具对比
+
+| 工具 | Windows 版下载大小 | 运行位置 |
+|---|---|---|
+| **Debloat Android** | **1.2 MB** | 电脑，通过 ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | 电脑，通过 ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | 手机，需要 Shizuku |
+
+核对日期：2026 年 12 月 30 日。前两个工具都需要另外下载 Google 的 ADB；本工具会自动为你下载。UAD-ng 和 Canta 覆盖的应用和品牌更多。
+
 ## 常见问题
 
 - **显示“found: 0”：** 更换数据线或 USB 接口，解锁手机，将 USB 模式设为文件传输，并检查 USB 调试。

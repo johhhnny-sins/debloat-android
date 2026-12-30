@@ -107,6 +107,16 @@ Lancez votre outil dans ce dossier, puis collez :
 
 > Lis AGENTS.md. Mon téléphone Android est branché en USB. Lance la simulation, explique-moi à quoi sert chaque application et demande-moi mon accord avant de modifier quoi que ce soit.
 
+## Comparaison avec d’autres outils
+
+| Outil | Téléchargement pour Windows | S’utilise sur |
+|---|---|---|
+| **Debloat Android** | **1,2 MB** | PC, via ADB |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, via ADB |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Téléphone, avec Shizuku |
+
+Vérifié le 30 décembre 2026. Les deux premiers ont besoin d’ADB de Google, à part ; cet outil le télécharge pour vous. UAD-ng et Canta couvrent plus d’applications et de marques.
+
 ## Problèmes
 
 - **« found: 0 » :** essayez un autre câble ou port USB, déverrouillez le téléphone, choisissez le mode USB transfert de fichiers et vérifiez le débogage USB.

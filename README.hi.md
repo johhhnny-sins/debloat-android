@@ -107,6 +107,16 @@ cd debloat-android
 
 > AGENTS.md पढ़ो। मेरा Android फ़ोन USB से जुड़ा है। पहले सिमुलेशन चलाओ, बताओ कि हर ऐप क्या करता है, और कुछ भी बदलने से पहले मुझसे पूछो।
 
+## दूसरे टूल से तुलना
+
+| टूल | Windows के लिए डाउनलोड | कहाँ चलता है |
+|---|---|---|
+| **Debloat Android** | **1.2 MB** | PC, ADB से |
+| [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, ADB से |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | फ़ोन, Shizuku के साथ |
+
+30 दिसंबर 2026 को जाँचा गया। पहले दोनों को Google का ADB अलग से चाहिए; यह टूल उसे अपने-आप डाउनलोड कर लेता है। UAD-ng और Canta ज़्यादा ऐप और ब्रांड कवर करते हैं।
+
 ## समस्याएँ
 
 - **"found: 0":** दूसरी केबल या USB पोर्ट आज़माएँ, फ़ोन अनलॉक करें, USB मोड को फ़ाइल ट्रांसफ़र पर रखें और USB डीबगिंग जाँचें।
