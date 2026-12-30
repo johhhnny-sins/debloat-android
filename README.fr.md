@@ -113,7 +113,7 @@ Lancez votre outil dans ce dossier, puis collez :
 |---|---|---|
 | **Debloat Android** | **1,2 MB** | PC, via ADB |
 | [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, via ADB |
-| [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Téléphone, avec Shizuku |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Téléphone, avec Shizuku, ou navigateur Chromium sur PC |
 
 Vérifié le 30 décembre 2026. Les deux premiers ont besoin d’ADB de Google, à part ; cet outil le télécharge pour vous. UAD-ng et Canta couvrent plus d’applications et de marques.
 

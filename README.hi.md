@@ -113,7 +113,7 @@ cd debloat-android
 |---|---|---|
 | **Debloat Android** | **1.2 MB** | PC, ADB से |
 | [UAD-ng 1.3.1](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | 20 MB | PC, ADB से |
-| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | फ़ोन, Shizuku के साथ |
+| [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | फ़ोन, Shizuku के साथ, या PC पर Chromium ब्राउज़र |
 
 30 दिसंबर 2026 को जाँचा गया। पहले दोनों को Google का ADB अलग से चाहिए; यह टूल उसे अपने-आप डाउनलोड कर लेता है। UAD-ng और Canta ज़्यादा ऐप और ब्रांड कवर करते हैं।
 
