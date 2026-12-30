@@ -15,6 +15,12 @@ Oprește de pe un PC cu Windows aplicațiile preinstalate, reclamele de pe ecran
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" width="327"></a>
 
+**De ce asta**
+
+- **Nimic de configurat pe PC**: descarcă singur ADB, de la Google
+- **Datele aplicațiilor rămân**: aplicațiile sunt dezactivate, nu șterse
+- **Simulare și anulare cu dublu clic**: anularea cuprinde și setări ca DNS, animații și ecranul de blocare
+
 ![Demo: Debloat Android](images/demo.gif)
 
 ## Ce s-a testat
@@ -120,6 +126,8 @@ Pornește programul în folderul acela, apoi lipește:
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Telefon, cu Shizuku, sau un browser Chromium pe PC |
 
 Verificat pe 30 decembrie 2026. Primele două au nevoie separat de ADB, de la Google; unealta aceasta îl descarcă singură. UAD-ng și Canta acoperă mai multe aplicații și mărci.
+
+Unealta aceasta are 47 de aplicații în listă; UAD-ng are peste 5.400.
 
 ## Probleme
 

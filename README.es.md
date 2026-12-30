@@ -15,6 +15,12 @@ Desactiva desde un PC con Windows las aplicaciones preinstaladas, los anuncios d
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" width="266"></a>
 
+**Por qué esta**
+
+- **Nada que configurar en el PC**: descarga ADB de Google por sí sola
+- **Los datos de las apps se conservan**: se desactivan, no se borran
+- **Vista previa y deshacer con doble clic**: deshacer incluye ajustes como DNS, animaciones y pantalla de bloqueo
+
 ![Demostración: Debloat Android](images/demo.gif)
 
 ## Qué se ha probado
@@ -116,6 +122,8 @@ Abre tu herramienta en esa carpeta y pega esto:
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Teléfono, con Shizuku, o un navegador Chromium en el PC |
 
 Comprobado el 30 de diciembre de 2026. Las dos primeras necesitan ADB de Google aparte; esta herramienta lo descarga por ti. UAD-ng y Canta cubren más aplicaciones y marcas.
+
+Esta herramienta tiene 47 aplicaciones en su lista; UAD-ng, más de 5.400.
 
 ## Problemas
 

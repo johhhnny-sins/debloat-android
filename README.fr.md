@@ -15,6 +15,12 @@ Désactivez depuis un PC Windows les applications préinstallées, les publicit�
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Laisser un pourboire" width="266"></a>
 
+**Pourquoi celui-ci**
+
+- **Rien à configurer sur le PC** : il télécharge ADB de Google tout seul
+- **Les données des applis restent** : elles sont désactivées, pas supprimées
+- **Aperçu et annulation d’un double-clic** : l’annulation couvre aussi le DNS, les animations et l’écran de verrouillage
+
 ![Démonstration: Debloat Android](images/demo.gif)
 
 ## Ce qui a été testé
@@ -116,6 +122,8 @@ Lancez votre outil dans ce dossier, puis collez :
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5,9 MB (APK) | Téléphone, avec Shizuku, ou navigateur Chromium sur PC |
 
 Vérifié le 30 décembre 2026. Les deux premiers ont besoin d’ADB de Google, à part ; cet outil le télécharge pour vous. UAD-ng et Canta couvrent plus d’applications et de marques.
+
+Cet outil a 47 applis dans sa liste ; UAD-ng en a plus de 5 400.
 
 ## Problèmes
 

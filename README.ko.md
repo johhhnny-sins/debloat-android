@@ -15,6 +15,12 @@ Windows PC에서 Android 휴대전화의 기본 설치 앱, 잠금 화면 광고
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" width="266"></a>
 
+**이 도구를 고르는 이유**
+
+- **PC에서 설정할 것이 없음**: Google에서 ADB를 자동으로 내려받습니다
+- **앱 데이터 유지**: 앱을 삭제하지 않고 사용 중지만 합니다
+- **더블클릭으로 미리 보기와 되돌리기**: DNS, 애니메이션, 잠금 화면 같은 설정도 되돌립니다
+
 ![데모: Debloat Android](images/demo.gif)
 
 ## 테스트 현황
@@ -116,6 +122,8 @@ cd debloat-android
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | 휴대전화(Shizuku 필요) 또는 PC의 Chromium 브라우저 |
 
 2026년 12월 30일에 확인했습니다. 위의 두 도구에는 Google의 ADB가 따로 필요하며, 이 도구는 자동으로 내려받습니다. UAD-ng와 Canta는 더 많은 앱과 제조사를 다룹니다.
+
+이 도구의 목록에는 앱 47개가 있고, UAD-ng에는 5,400개가 넘습니다.
 
 ## 문제 해결
 

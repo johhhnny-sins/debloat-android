@@ -15,6 +15,12 @@ Windows PC से अपने Android फ़ोन के पहले से �
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" width="266"></a>
 
+**यही क्यों**
+
+- **PC पर कुछ सेट नहीं करना**: ADB ख़ुद Google से डाउनलोड करता है
+- **ऐप का डेटा बना रहता है**: ऐप बंद किए जाते हैं, मिटाए नहीं
+- **डबल-क्लिक से प्रीव्यू और undo**: undo में DNS, एनिमेशन और लॉक स्क्रीन जैसी सेटिंग भी शामिल हैं
+
 ![डेमो: Debloat Android](images/demo.gif)
 
 ## क्या जाँचा गया है
@@ -116,6 +122,8 @@ cd debloat-android
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | फ़ोन, Shizuku के साथ, या PC पर Chromium ब्राउज़र |
 
 30 दिसंबर 2026 को जाँचा गया। पहले दोनों को Google का ADB अलग से चाहिए; यह टूल उसे अपने-आप डाउनलोड कर लेता है। UAD-ng और Canta ज़्यादा ऐप और ब्रांड कवर करते हैं।
+
+इस टूल की सूची में 47 ऐप हैं; UAD-ng में 5,400 से ज़्यादा।
 
 ## समस्याएँ
 

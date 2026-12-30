@@ -17,6 +17,12 @@ It also starts on other **Galaxy S** models, **realme**, **OnePlus** and other A
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" width="266"></a>
 
+**Why this one**
+
+- **Nothing to set up on the PC**: it downloads ADB from Google by itself
+- **Your app data stays**: apps are disabled, not deleted
+- **Preview and undo with a double-click**: undo also covers settings such as DNS, animations and the lock screen
+
 ![Demo: Debloat Android](images/demo.gif)
 
 ## What has been tested
@@ -142,6 +148,8 @@ adb shell settings put global window_animation_scale 0.5
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | Phone, with Shizuku, or a Chromium browser on the PC |
 
 Checked on 30 December 2026. ADB from Google is a separate download for the first two; this tool fetches it for you. UAD-ng and Canta cover more apps and brands.
+
+This tool has 47 apps in its list; UAD-ng has more than 5,400.
 
 ## FAQ
 

@@ -15,6 +15,12 @@
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" width="266"></a>
 
+**为什么选它**
+
+- **电脑上无需配置**：会自动从 Google 下载 ADB
+- **应用数据保留**：应用只是停用，不会删除
+- **双击即可预览和撤销**：撤销也包括 DNS、动画和锁屏等设置
+
 ![演示: Debloat Android](images/demo.gif)
 
 ## 测试情况
@@ -116,6 +122,8 @@ cd debloat-android
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | 手机（需要 Shizuku），或电脑上的 Chromium 浏览器 |
 
 核对日期：2026 年 12 月 30 日。前两个工具都需要另外下载 Google 的 ADB；本工具会自动为你下载。UAD-ng 和 Canta 覆盖的应用和品牌更多。
+
+本工具的列表中有 47 个应用，UAD-ng 则超过 5,400 个。
 
 ## 常见问题
 

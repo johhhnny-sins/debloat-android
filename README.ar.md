@@ -17,6 +17,12 @@
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" width="266"></a>
 
+**لماذا هذه الأداة**
+
+- **لا إعداد على الحاسوب**: تنزّل ADB من Google تلقائيًا
+- **تبقى بيانات التطبيقات**: تُعطَّل التطبيقات ولا تُحذف
+- **معاينة وتراجع بنقرة مزدوجة**: يشمل التراجع إعدادات مثل DNS والحركات وشاشة القفل
+
 ![عرض توضيحي: Debloat Android](images/demo.gif)
 
 ## ما الذي تم اختباره
@@ -126,6 +132,8 @@ cd debloat-android
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | الهاتف مع Shizuku، أو متصفح Chromium على الحاسوب |
 
 جرى التحقق في 30 ديسمبر 2026. تحتاج الأداتان الأوليان إلى تنزيل ADB من Google على حدة، وهذه الأداة تنزّله لك. تغطي UAD-ng وCanta تطبيقات وعلامات تجارية أكثر.
+
+تضم قائمة هذه الأداة 47 تطبيقًا، بينما تضم قائمة UAD-ng أكثر من 5,400.
 
 ## المشكلات
 

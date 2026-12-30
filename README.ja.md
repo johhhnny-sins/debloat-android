@@ -15,6 +15,12 @@ Windows PC から、Android スマートフォンのプリインストールア�
 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" width="266"></a>
 
+**選ぶ理由**
+
+- **PC 側の準備は不要**：ADB を Google から自動でダウンロードします
+- **アプリのデータは残る**：アプリは削除せず、無効にするだけです
+- **ダブルクリックで確認と取り消し**：DNS、アニメーション、ロック画面などの設定も元に戻せます
+
 ![デモ: Debloat Android](images/demo.gif)
 
 ## テスト状況
@@ -116,6 +122,8 @@ cd debloat-android
 | [Canta 4.3.1](https://github.com/samolego/Canta) | 5.9 MB (APK) | スマートフォン（Shizuku が必要）、または PC の Chromium 系ブラウザー |
 
 2026 年 12 月 30 日に確認。上の 2 つには Google の ADB が別途必要ですが、このツールは自動でダウンロードします。対応するアプリやメーカーは UAD-ng と Canta のほうが多いです。
+
+このツールのリストは 47 個のアプリ、UAD-ng は 5,400 個以上です。
 
 ## トラブルシューティング
 
